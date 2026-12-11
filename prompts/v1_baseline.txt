@@ -1,0 +1,3 @@
+Extract the main crypto asset, signal category, market sentiment, and any key numerical price or percentage mentioned in the following market brief. Return the result in JSON format.
+
+Text: {{input_text}}

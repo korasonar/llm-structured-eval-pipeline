@@ -1,0 +1,37 @@
+{
+  "BRIEF-01": {
+    "asset": "BTC",
+    "signal_type": "ONCHAIN_FLOW",
+    "sentiment": "BULLISH",
+    "key_metric_value": 14500,
+    "has_explicit_number": true
+  },
+  "BRIEF-02": {
+    "asset": "MACRO",
+    "signal_type": "MACRO_POLICY",
+    "sentiment": "NEUTRAL",
+    "key_metric_value": 4.25,
+    "has_explicit_number": true
+  },
+  "BRIEF-03": {
+    "asset": "ETH",
+    "signal_type": "ONCHAIN_FLOW",
+    "sentiment": "BULLISH",
+    "key_metric_value": null,
+    "has_explicit_number": false
+  },
+  "BRIEF-04": {
+    "asset": "BTC",
+    "signal_type": "PRICE_ACTION",
+    "sentiment": "BULLISH",
+    "key_metric_value": 46700,
+    "has_explicit_number": true
+  },
+  "BRIEF-05": {
+    "asset": "USDT",
+    "signal_type": "LIQUIDITY",
+    "sentiment": "BULLISH",
+    "key_metric_value": 5.4,
+    "has_explicit_number": true
+  }
+}

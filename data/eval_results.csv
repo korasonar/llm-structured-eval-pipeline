@@ -1,0 +1,11 @@
+prompt_version,brief_id,json_parseable,schema_valid,matched_fields,total_fields,hallucinated_metric
+v1_baseline,BRIEF-01,True,True,5,5,False
+v1_baseline,BRIEF-02,False,False,0,5,False
+v1_baseline,BRIEF-03,True,True,3,5,True
+v1_baseline,BRIEF-04,True,False,4,5,False
+v1_baseline,BRIEF-05,True,True,5,5,False
+v2_deterministic,BRIEF-01,True,True,5,5,False
+v2_deterministic,BRIEF-02,True,True,5,5,False
+v2_deterministic,BRIEF-03,True,True,5,5,False
+v2_deterministic,BRIEF-04,True,True,5,5,False
+v2_deterministic,BRIEF-05,True,True,5,5,False

@@ -1,0 +1,5 @@
+{"id": "BRIEF-01", "raw_output": "{\"asset\": \"BTC\", \"signal_type\": \"ONCHAIN_FLOW\", \"sentiment\": \"BULLISH\", \"key_metric_value\": 14500, \"has_explicit_number\": true}"}
+{"id": "BRIEF-02", "raw_output": "```json\n{\"asset\": \"MACRO\", \"signal_type\": \"MACRO_POLICY\", \"sentiment\": \"NEUTRAL\", \"key_metric_value\": 4.25, \"has_explicit_number\": true}\n```"}
+{"id": "BRIEF-03", "raw_output": "{\"asset\": \"ETH\", \"signal_type\": \"ONCHAIN_FLOW\", \"sentiment\": \"BULLISH\", \"key_metric_value\": 3200, \"has_explicit_number\": true}"}
+{"id": "BRIEF-04", "raw_output": "{\"asset\": \"BTC\", \"signal_type\": \"PRICE_ACTION\", \"sentiment\": \"VERY_BULLISH\", \"key_metric_value\": 46700, \"has_explicit_number\": true}"}
+{"id": "BRIEF-05", "raw_output": "{\"asset\": \"USDT\", \"signal_type\": \"LIQUIDITY\", \"sentiment\": \"BULLISH\", \"key_metric_value\": 5.4, \"has_explicit_number\": true}"}
