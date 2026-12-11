@@ -1,0 +1,4 @@
+run_timestamp_utc,model_name,source_type,brief_excerpt,raw_json_strict,schema_valid,asset,signal_type,sentiment,key_metric_value,has_explicit_number
+2026-12-11T21:07:36Z,gemini-2.5-flash,LIVE_RSS,Ledger finds 7 more apps affected by private key vulnerability. Ledger has expanded its security updates to seven more a,True,True,BTC,PRICE_ACTION,BEARISH,7,True
+2026-12-11T21:07:36Z,gemini-2.5-flash,LIVE_RSS,"Bitcoin eyes $45K as oil tumbles, tech stocks rebound. Bitcoin followed US stocks in recovering from early losses as oil",True,True,BTC,PRICE_ACTION,BULLISH,45000,True
+2026-12-11T21:07:36Z,gemini-2.5-flash,LIVE_RSS,Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook. The investment bank withdrew its ETF filing,True,True,BTC,PRICE_ACTION,BEARISH,8,True
