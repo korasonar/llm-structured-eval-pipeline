@@ -1,0 +1,34 @@
+name: Weekly Live LLM Extraction Audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 14 * * 1,5'
+
+permissions:
+  contents: write
+
+jobs:
+  run-live-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run live deterministic LLM pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python src/live_pipeline.py
+
+      - name: Commit live audit telemetry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/live_audit_log.csv
+          git diff --staged --quiet || git commit -m "chore(audit): append live LLM extraction telemetry"
+          git push
