@@ -34,7 +34,7 @@ Evaluated across 5 multi-regime market briefs (`25` total target fields):
 Requires Python 3.10+ standard library:
 
 ```bash
-git clone [https://github.com/korasonar/llm-structured-eval-pipeline.git](https://github.com/korasonar/llm-structured-eval-pipeline.git)
+git clone https://github.com/korasonar/llm-structured-eval-pipeline.git
 cd llm-structured-eval-pipeline
 python src/evaluator.py
 ```
