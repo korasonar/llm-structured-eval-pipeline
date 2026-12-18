@@ -5,3 +5,6 @@ run_timestamp_utc,model_name,source_type,brief_excerpt,raw_json_strict,schema_va
 2026-12-14T15:49:25Z,gemini-2.5-flash,LIVE_RSS,"Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B. Michael Saylor’s Strategy increased its Bitcoin ",True,True,BTC,ONCHAIN_FLOW,BULLISH,500.0,True
 2026-12-14T15:49:25Z,gemini-2.5-flash,LIVE_RSS,"UK launches inquiry into stablecoins, digital pound and tokenization. UK lawmakers will assess the economic benefits and",True,True,MACRO,MACRO_POLICY,NEUTRAL,2027,True
 2026-12-14T15:49:25Z,gemini-2.5-flash,LIVE_RSS,Vitalik Buterin floats 2-day window to cancel crypto transfers. Vitalik Buterin outlined a wallet security model that co,True,True,ETH,PRICE_ACTION,NEUTRAL,2,True
+2026-12-18T14:39:26Z,gemini-2.5-flash,LIVE_RSS,"World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs. The Tron founder sought nearly $264,000 in sanct",True,True,MACRO,MACRO_POLICY,NEUTRAL,36500.0,True
+2026-12-18T14:39:26Z,gemini-2.5-flash,LIVE_RSS,Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum. Liquidation revenue from December’s sell-off help,True,True,ETH,ONCHAIN_FLOW,NEUTRAL,53,True
+2026-12-18T14:39:26Z,gemini-2.5-flash,LIVE_RSS,OKX credits regulated derivatives for its European volume surge. Coinbase and Kraken have also expanded regulated crypto,True,True,MACRO,LIQUIDITY,BULLISH,,False
