@@ -11,3 +11,6 @@ run_timestamp_utc,model_name,source_type,brief_excerpt,raw_json_strict,schema_va
 2026-12-21T14:45:36Z,gemini-2.5-flash,LIVE_RSS,Here’s what happened in crypto today. Need to know what happened in crypto today? Here is the latest news on daily trend,True,True,BTC,PRICE_ACTION,NEUTRAL,,False
 2026-12-21T14:45:36Z,gemini-2.5-flash,LIVE_RSS,Aptos community approves post-quantum signatures with 100% support. AIP-137 proposes a hash-based signature scheme allow,True,True,MACRO,PRICE_ACTION,BULLISH,100.0,True
 2026-12-21T14:45:36Z,gemini-2.5-flash,LIVE_RSS,"Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M. Strategy bought 500 Bitcoin in each of the prev",True,True,BTC,ONCHAIN_FLOW,BULLISH,1500,True
+2026-12-25T14:40:03Z,gemini-2.5-flash,LIVE_RSS,Here’s what happened in crypto today. Need to know what happened in crypto today? Here is the latest news on daily trend,True,True,BTC,PRICE_ACTION,NEUTRAL,,False
+2026-12-25T14:40:03Z,gemini-2.5-flash,LIVE_RSS,"Coinbase confirms exploit on Christmas, says user funds safe. Coinbase said a deposit processing bug led to the theft of",True,True,MACRO,PRICE_ACTION,NEUTRAL,,False
+2026-12-25T14:40:03Z,gemini-2.5-flash,LIVE_RSS,Bitcoin taps $50K for first time in 2 weeks as Santa rally holds. Bitcoin climbed to its highest level since Dec. 10 on ,True,True,BTC,PRICE_ACTION,BULLISH,50000,True
