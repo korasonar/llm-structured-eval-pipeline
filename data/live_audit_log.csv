@@ -14,3 +14,6 @@ run_timestamp_utc,model_name,source_type,brief_excerpt,raw_json_strict,schema_va
 2026-12-25T14:40:03Z,gemini-2.5-flash,LIVE_RSS,Here’s what happened in crypto today. Need to know what happened in crypto today? Here is the latest news on daily trend,True,True,BTC,PRICE_ACTION,NEUTRAL,,False
 2026-12-25T14:40:03Z,gemini-2.5-flash,LIVE_RSS,"Coinbase confirms exploit on Christmas, says user funds safe. Coinbase said a deposit processing bug led to the theft of",True,True,MACRO,PRICE_ACTION,NEUTRAL,,False
 2026-12-25T14:40:03Z,gemini-2.5-flash,LIVE_RSS,Bitcoin taps $50K for first time in 2 weeks as Santa rally holds. Bitcoin climbed to its highest level since Dec. 10 on ,True,True,BTC,PRICE_ACTION,BULLISH,50000,True
+2026-12-28T14:47:25Z,gemini-2.5-flash,LIVE_RSS,"Strategy pauses Bitcoin purchases, buys back $243M in STRC shares. Strategy raised $300 million through common stock sal",True,True,BTC,ONCHAIN_FLOW,NEUTRAL,243.0,True
+2026-12-28T14:47:25Z,gemini-2.5-flash,LIVE_RSS,Vietnam grants first crypto exchange license to SCEX. Domestic investors could face penalties for trading through unlice,True,True,MACRO,MACRO_POLICY,BULLISH,6,True
+2026-12-28T14:47:25Z,gemini-2.5-flash,LIVE_RSS,Here’s what happened in crypto today. Need to know what happened in crypto today? Here is the latest news on daily trend,True,True,BTC,PRICE_ACTION,NEUTRAL,,False
